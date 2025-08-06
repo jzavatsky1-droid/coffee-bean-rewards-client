@@ -22,7 +22,7 @@
       const [classes, setClasses] = useState([]);
       const [points, setPoints] = useState(0);
       const [view, setView] = useState('login');
-      const API_URL = 'YOUR_RENDER_BACKEND_URL'; // Replace with your Render backend URL, e.g., https://coffee-bean-rewards-server.onrender.com
+      const API_URL = 'https://coffee-bean-rewards-server.onrender.com/';
 
       const login = async (email, password) => {
         const response = await fetch(`${API_URL}/api/login`, {
